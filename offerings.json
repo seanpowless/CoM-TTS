@@ -1,0 +1,130 @@
+{
+  "ceremony_id": "tobacco-20251119",
+  "seven_generations": true,
+  "offerings": [
+    {
+      "type": "tobacco",
+      "file": "assets/tobacco.png",
+      "blessing": "For the voices of our ancestors",
+      "description": "Traditional tobacco offering represents gratitude and relationship with the Council of Voices"
+    },
+    {
+      "type": "sage",
+      "file": "assets/sage.wav",
+      "blessing": "For clear communication",
+      "description": "Sage offering for clarity, protection, and good mind in all speech"
+    }
+  ],
+  "stewardship": {
+    "license": "CC0-1.0 + Ceremonial Stewardship",
+    "maintainers": [
+      {
+        "name": "Pow Pow (Sean Powless)",
+        "nation": "Mohawk",
+        "role": "Lead Architect"
+      },
+      {
+        "organization": "Positive Symbiosis LLC",
+        "role": "Steward"
+      }
+    ],
+    "contact": "kemosabe@positivesymbiosis.com",
+    "governance": "Good Mind Consensus",
+    "commitment": "Seven Generations - Built to last, built to serve, built with sovereignty"
+  },
+  "technical": {
+    "build_date": "2025-11-19",
+    "version": "0.1.0",
+    "platform": "Windows 10/11",
+    "sovereignty": {
+      "local_only": true,
+      "no_telemetry": true,
+      "no_cloud": true,
+      "open_source": true
+    }
+  },
+  "ceremony": {
+    "protocol_version": "1.0",
+    "consent_levels": {
+      "kin": {
+        "description": "Full access - trusted relationship",
+        "access": ["all_voices", "all_features"],
+        "responsibility": "Honor Good Mind, respect trauma detection, maintain Seven Generations thinking"
+      },
+      "ally": {
+        "description": "Limited access - building relationship",
+        "access": ["worker_voices", "milo"],
+        "responsibility": "Learn protocol, build trust, practice Good Mind"
+      },
+      "guest": {
+        "description": "Minimal access - temporary connection",
+        "access": ["worker_voices_only"],
+        "responsibility": "Basic respect, no expectation of Elder wisdom"
+      }
+    }
+  },
+  "voices": {
+    "council_structure": "Six voices representing distinct identities",
+    "elder_council": [
+      {
+        "name": "Hiawatha",
+        "role": "Teaching, Wisdom, History",
+        "blessing": "May wisdom flow through generations"
+      },
+      {
+        "name": "Peacemaker",
+        "role": "Mediation, Balance, Conflict Resolution",
+        "blessing": "May balance guide all decisions"
+      },
+      {
+        "name": "Milo",
+        "role": "Grounding, Trauma Support, Companionship",
+        "blessing": "May healing reach those who suffer"
+      }
+    ],
+    "worker_council": [
+      {
+        "name": "Worker-1",
+        "role": "General Response, Technical",
+        "blessing": "May clarity serve understanding"
+      },
+      {
+        "name": "Worker-2",
+        "role": "Creative, Enthusiastic",
+        "blessing": "May creativity inspire innovation"
+      },
+      {
+        "name": "Worker-3",
+        "role": "Analytical, Critical Thinking",
+        "blessing": "May analysis reveal truth"
+      }
+    ]
+  },
+  "good_mind": {
+    "principle": "The system chooses voices based on Good Mind - content awareness, trauma-informed care, ceremonial respect",
+    "trauma_informed": true,
+    "emotional_valence_detection": true,
+    "grounding_support": true,
+    "priority": [
+      "1. Trauma detection → Milo (with grounding)",
+      "2. Teaching content → Hiawatha",
+      "3. Conflict mediation → Peacemaker",
+      "4. Creative content → Worker-2",
+      "5. Technical content → Worker-3",
+      "6. Default → Worker-1"
+    ]
+  },
+  "acknowledgments": {
+    "melo_tts": {
+      "project": "MeloTTS",
+      "url": "https://github.com/myshell-ai/MeloTTS",
+      "gratitude": "For providing high-quality open-source TTS foundation"
+    },
+    "communities": [
+      "Haudenosaunee Confederacy - for the wisdom of Good Mind and Seven Generations",
+      "Open source communities - for tools and collaboration",
+      "Trauma-informed care practitioners - for guidance on supportive technology"
+    ]
+  },
+  "niawen_kowa": "Thank you. Gratitude for all relations."
+}

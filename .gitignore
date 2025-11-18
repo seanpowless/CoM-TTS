@@ -1,0 +1,68 @@
+# Rust
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Models (large files)
+models/voices/
+*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Audio files
+assets/*.wav
+assets/*.mp3
+*.wav
+*.mp3
+
+# Logs
+*.log
+logs/
+
+# Config (may contain sensitive data)
+tts-config.local.json
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+test_output/
+*.test
+
+# Build artifacts
+*.exe
+*.dll
+*.dylib
+*.so
+
+# Temporary files
+tmp/
+temp/
+*.tmp

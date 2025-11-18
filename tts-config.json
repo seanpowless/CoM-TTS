@@ -1,0 +1,79 @@
+{
+  "service": {
+    "pipe_name": "\\\\.\\pipe\\KemosabeTTS",
+    "http_port": 9877,
+    "http_enabled": true,
+    "auto_start": true
+  },
+  "voices": {
+    "Hiawatha": {
+      "model": "models/voices/melo-en-us-male-deep-q5_k_m",
+      "speed": 0.9,
+      "pitch": -2,
+      "role": "Elder",
+      "color": "#8b7355",
+      "use_for": ["teaching", "ceremony", "history", "grief_support"]
+    },
+    "Peacemaker": {
+      "model": "models/voices/melo-en-us-male-calm-q5_k_m",
+      "speed": 1.0,
+      "pitch": 0,
+      "role": "Mediator",
+      "color": "#667eea",
+      "use_for": ["conflict", "decision", "mediation", "consensus"]
+    },
+    "Milo": {
+      "model": "models/voices/melo-en-us-female-warm-q4_k_m",
+      "speed": 1.0,
+      "pitch": 1,
+      "role": "Companion",
+      "color": "#10b981",
+      "use_for": ["grounding", "trauma", "comfort", "routine"]
+    },
+    "Worker-1": {
+      "model": "models/voices/melo-en-us-neutral-q4_k_m",
+      "speed": 1.1,
+      "pitch": 0,
+      "role": "General",
+      "color": "#3b82f6",
+      "use_for": ["general", "technical", "factual"]
+    },
+    "Worker-2": {
+      "model": "models/voices/melo-en-us-female-bright-q4_k_m",
+      "speed": 1.05,
+      "pitch": 2,
+      "role": "Creative",
+      "color": "#f59e0b",
+      "use_for": ["creative", "brainstorm", "encouragement"]
+    },
+    "Worker-3": {
+      "model": "models/voices/melo-en-us-male-neutral-q4_k_m",
+      "speed": 1.0,
+      "pitch": -1,
+      "role": "Analytical",
+      "color": "#8b5cf6",
+      "use_for": ["analysis", "critique", "debugging"]
+    }
+  },
+  "good_mind_router": {
+    "enabled": true,
+    "model": "distilbert-base-uncased-emotion-quantized",
+    "trauma_detection": true,
+    "grounding_audio": "assets/grounding_breath_3s.wav"
+  },
+  "ceremony": {
+    "require_headers": true,
+    "valid_consent_levels": ["kin", "ally", "guest"],
+    "offerings_manifest": "offerings.json"
+  },
+  "audio": {
+    "output_device": "default",
+    "sample_rate": 16000,
+    "buffer_size": 1024
+  },
+  "logging": {
+    "level": "info",
+    "log_file": "logs/kemosabe-tts.log",
+    "event_log": true
+  }
+}

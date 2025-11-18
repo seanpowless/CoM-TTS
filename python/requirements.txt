@@ -1,0 +1,19 @@
+# Kemosabe TTS Python Requirements
+# CPU-optimized for local inference, no cloud dependencies
+
+# Core dependencies
+torch==2.3.1+cpu -f https://download.pytorch.org/whl/torch_stable.html
+numpy>=1.24.0,<2.0.0
+
+# Audio processing
+soundfile>=0.12.1
+librosa>=0.10.0
+
+# MeloTTS (install from GitHub)
+# git+https://github.com/myshell-ai/MeloTTS.git
+
+# Optional: ML models for emotion detection
+# transformers>=4.30.0
+# optimum>=1.12.0  # For quantized models
+
+# Utilities
